@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "instagram-clone",
+    "name": "Instagram Clone",
     "slug": "instagram-clone",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,10 +20,38 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.RECORD_AUDIO"
+      ],
+      "package": "com.zouhiram.instagramclone"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Accès à la galerie pour publier des photos",
+          "cameraPermission": "Accès à la caméra pour prendre des photos"
+        }
+      ]
+    ],
+    "extra": {
+      "firebase": {
+        "apiKey": "AIzaSyCk41PMzPya7756oRZoTTpIIsly8JdfDow",
+        "authDomain": "instagram-clone-4421e.firebaseapp.com",
+        "projectId": "instagram-clone-4421e",
+        "storageBucket": "instagram-clone-4421e.firebasestorage.app",
+        "messagingSenderId": "736516470277",
+        "appId": "1:736516470277:web:5173a4706a8ec2ea980e6c"
+      },
+      "cloudinary": {
+        "cloudName": "dhzlmtl8e",
+        "uploadPreset": "instagram_clone"
+      }
     }
   }
 }
